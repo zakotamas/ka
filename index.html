@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AblakMester Nyílászáró Kft.</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪟</text></svg>" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="img/logo.jpg" alt="AblakMester logo" class="logo" onerror="this.style.display='none'"/> 
+        <div class="brand-text">
+          <h1 data-i18n="company">KerkaAblak</h1>
+          <p data-i18n="tagline">Minőségi nyílászárók, precíz beszerelés</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Fő navigáció">
+        <ul id="nav-list" class="nav-list">
+          <li><a href="#top" class="nav-link"><span data-i18n="home">Home</span></a></li>
+          <li><a href="#about" class="nav-link"><span data-i18n="about">Rólunk</span></a></li>
+          <li><a href="#products" class="nav-link"><span data-i18n="products">Termékek</span></a></li>
+          <li><a href="#testimonials" class="nav-link"><span data-i18n="testimonials">Rólunk mondták</span></a></li>
+          <li><a href="#refs" class="nav-link"><span data-i18n="refs">Referenciák</span></a></li>
+          <li><a href="#contact" class="nav-link"><span data-i18n="contact">Kapcsolat</span></a></li>
+        </ul>
+
+        <div class="controls" role="group" aria-label="Vezérlők">
+          <div class="lang-dropdown" id="langDropdown">
+            <button id="langBtn" class="lang-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Nyelv">
+              <span id="langLabel">Magyar</span>
+              <svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </button>
+            <ul id="langMenu" class="lang-menu" role="listbox" tabindex="-1" aria-label="Nyelvek">
+              <li role="option" data-lang="hu" class="lang-item">Magyar</li>
+              <li role="option" data-lang="de" class="lang-item">Deutsch</li>
+              <li role="option" data-lang="en" class="lang-item">English</li>
+            </ul>
+          </div>
+
+          <button id="themeToggle" class="theme-toggle" aria-pressed="false" title="Téma váltás" aria-label="Téma váltás">
+            <span class="theme-track" aria-hidden="true">
+              <span class="theme-thumb" aria-hidden="true"></span>
+            </span>
+          </button>
+
+          <button class="hamburger" aria-controls="nav-list" aria-expanded="false" id="hamburger" title="Menü">
+            <span class="sr-only" data-i18n="menu">Menü</span>
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="img/kep88.jpg" alt="" />
+      </div>
+
+      <div class="hero-inner container">
+        <div class="hero-text">
+          <div class="text-panel slide-in">
+            <h2 data-i18n="heroTitle">Új ablakok, jobb életminőség</h2>
+            <p data-i18n="heroLead">Energiahatékony nyílászárók, gyors csere és profi beszerelés. Kérj ingyenes felmérést!</p>
+            <a href="#contact" class="btn primary" data-i18n="getQuote">Ingyenes felmérés</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="grid about-grid">
+          <div class="text about-card slide-in">
+             <h3 class="section-title" data-i18n="aboutTitle">Rólunk</h3>
+             <div class="accent-line"></div>
+            <p data-i18n="aboutText" class="about-desc">Több mint 5+ év tapasztalat, saját csapat és garancia minden munkára. Célunk, hogy otthonod kényelme és energiahatékonysága javuljon.</p>
+            
+            <ul class="features">
+              <li data-i18n="feature1">Ingyenes helyszíni felmérés</li>
+              <li data-i18n="feature2">Gyors kivitelezés</li>
+              <li data-i18n="feature3">5 év garancia</li>
+            </ul>
+            
+            <div class="about-badge">
+                <span class="badge-year">5+</span>
+                <span class="badge-text">Év tapasztalat</span>
+            </div>
+          </div>
+          
+          <div class="about-images slide-in delay">
+            <div class="img-card hover-zoom">
+              <img src="img/hand.png" alt="Munka közben" loading="lazy" />
+              <div class="img-overlay">
+                <span data-i18n="trust">Megbízható partner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products" id="products">
+      <div class="container">
+        <h3 class="section-title" data-i18n="productsTitle">Termékek</h3>
+        <div class="cards">
+          <article class="product-card slide-in">
+            <img src="img/kep1.jpg" alt="" loading="lazy" />
+            <div class="card-body">
+              <h4 data-i18n="prod1">Műanyag ablakok</h4>
+              <p data-i18n="prod1desc">Kiváló hőszigetelés, kedvező ár.</p>
+              <a class="btn product-cta" href="termekek.html" aria-label="Tovább a műanyag ablakokhoz" data-i18n="more">Tovább</a>
+            </div>
+          </article>
+
+          <article class="product-card slide-in delay">
+            <img src="img/kep2.jpg" alt="" loading="lazy" />
+            <div class="card-body">
+              <h4 data-i18n="prod2">Fa ablakok</h4>
+              <p data-i18n="prod2desc">Elegáns megjelenés, természetes anyagok.</p>
+              <a class="btn product-cta" href="termekek.html" aria-label="Tovább a fa ablakokhoz" data-i18n="more">Tovább</a>
+            </div>
+          </article>
+
+          <article class="product-card slide-in delay2">
+            <img src="img/kep4.jpg" alt="" loading="lazy" />
+            <div class="card-body">
+              <h4 data-i18n="prod3">Bejárati ajtók</h4>
+              <p data-i18n="prod3desc">Biztonság és stílus egyben.</p>
+              <a class="btn product-cta" href="termekek.html" aria-label="Tovább a bejárati ajtókhoz" data-i18n="more">Tovább</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials" aria-label="Rólunk mondták">
+      <div class="container">
+        <h3 class="section-title" data-i18n="testimonialsTitle">Rólunk mondták</h3>
+
+        <div class="marquee-wrap" tabindex="0" aria-live="off">
+          <div class="marquee" id="marquee">
+            <blockquote class="testimonial">
+              <p data-i18n="t1">"Gyors, tiszta munka. Az ablakok óriási különbséget hoztak a fűtésszámlában."</p>
+              <cite>— Kovács Anna</cite>
+            </blockquote>
+
+            <blockquote class="testimonial">
+              <p data-i18n="t2">"Barátságos csapat, pontos határidő. Csak ajánlani tudom."</p>
+              <cite>— Müller Hans</cite>
+            </blockquote>
+
+            <blockquote class="testimonial">
+              <p>"Kiváló kommunikáció és precíz kivitelezés."</p>
+              <cite>— Szabó Péter</cite>
+            </blockquote>
+
+            <blockquote class="testimonial">
+              <p>"A csapat időben érkezett, minden tiszta maradt a munka után."</p>
+              <cite>— Novak Maria</cite>
+            </blockquote>
+
+            <blockquote class="testimonial">
+              <p>"Az új ablakok csendesebbé és melegebbé tették a lakást."</p>
+              <cite>— Horváth Gábor</cite>
+            </blockquote>
+
+            <blockquote class="testimonial">
+              <p>"Versenyképes ár, magas minőség, gyors szerelés."</p>
+              <cite>— Schmidt Eva</cite>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section refs" id="refs">
+      <div class="container">
+        <h3 class="section-title" data-i18n="refsTitle">Referenciák</h3>
+        <div class="masonry">
+          <div class="ref-card"><img src="img/ablak.png" alt="" loading="lazy" /></div>
+          <div class="ref-card"><img src="img/ajto.png" alt="" loading="lazy" /></div>
+          <div class="ref-card"><img src="img/reluxa.png" alt="" loading="lazy" /></div>
+        </div>
+
+        <div class="refs-cta">
+          <a class="btn primary" href="referencia.html" data-i18n="moreRefs">Tovább a referenciákhoz</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h3 class="section-title" data-i18n="contactTitle">Kapcsolat</h3>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <div class="contact-card slide-in">
+              <h4 data-i18n="phoneLabel">Telefon</h4>
+              <p class="contact-large">
+                <a href="tel:+36301234567" class="phone-link">+36 30 123 4567</a>
+              </p>
+              <p class="muted">Hívható: H–P 8:00–18:00</p>
+            </div>
+
+            <div class="contact-card slide-in delay">
+              <h4 data-i18n="emailLabel">E-mail</h4>
+              <p class="contact-large">info@ablakmester.hu</p>
+              <p class="muted">Válasz 24 órán belül</p>
+            </div>
+
+            <div class="contact-card slide-in delay2">
+              <h4 data-i18n="address">Cím</h4>
+              <p class="contact-large">xyzz Városneve, jonev utca 5.</p>
+              <p class="muted">Megközelíthető tömegközlekedéssel</p>
+            </div>
+
+            <div class="contact-card slide-in delay3">
+              <h4 data-i18n="hours">Nyitvatartás</h4>
+              <p class="contact-large">H–P 8:00–17:00</p>
+              <p class="muted">Szükség esetén hétvégén is egyeztetés alapján</p>
+            </div>
+          </div>
+
+          <div class="map-and-social slide-in delay4" aria-hidden="false">
+            <img class="map-img" src="img/kep88.jpg" alt="Cég helyszíne" loading="lazy" />
+            <div class="socials">
+              <a class="social" href="#" aria-label="Facebook">Facebook</a>
+              <a class="social" href="#" aria-label="Instagram">Instagram</a>
+              <a class="social" href="#" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> AblakMester. <span data-i18n="rights">Minden jog fenntartva</span>.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
